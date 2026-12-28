@@ -1,0 +1,4 @@
+Fontes usadas no JC OS
+DM Sans: Copyright 2014 The DM Sans Project Authors. Licença SIL Open Font License 1.1 (https://openfontlicense.org). Versão reduzida, renomeada para "JC".
+DejaVu Sans Mono: baseada em Bitstream Vera, Copyright (c) 2003 by Bitstream, Inc. As mudanças da DejaVu são de domínio público (https://dejavu-fonts.github.io/License.html). Versão reduzida, renomeada para "JCMono".
+O restante (visual, ícones, sons, músicas e código) foi feito para o JC OS.
